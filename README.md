@@ -1,11 +1,11 @@
-📌 Digital Literacy & Cyber Awareness Project
-👤 Student Details
-Name: Dhruv Sharma
-Registration Number: 25BCE10730
-Branch: B.Tech CSE
-Year: 1st Year
-📖 Project Overview
-This project focuses on improving digital literacy, professional communication, and cyber safety awareness. It includes practical tasks such as creating online profiles, practicing coding platforms, designing a digital infographic, writing professional emails, and understanding cybercrime scenarios.
+📌 Digital Literacy & Cyber Awareness Project 
+👤 Student Details 
+Name: Dhruv Sharma 
+Registration Number: 25BCE10730 
+Branch: B.Tech CSE 
+Year: 1st Year 
+📖 Project Overview 
+This project focuses on improving digital literacy, professional communication, and cyber safety awareness. It includes practical tasks such as creating online profiles, practicing coding platforms, designing a digital infographic, writing professional emails, and understanding cybercrime scenarios. 
 
 The goal of this project is to help students use digital tools effectively, communicate professionally, and stay safe while using the internet.
 
